@@ -1,0 +1,6 @@
+{"ts": 1762198742.4458287, "camera": "cam0", "class": "Knife", "bbox": [0, 4, 155, 258], "first_frame": 1, "last_frame": 8, "best_conf": 0.6897368431091309, "attached_person_id": null}
+{"ts": 1762198777.855539, "camera": "cam0", "class": "Pistol", "bbox": [437, 204, 639, 480], "first_frame": 175, "last_frame": 208, "best_conf": 0.6049407720565796, "attached_person_id": null}
+{"ts": 1762198799.171894, "camera": "cam0", "class": "Pistol", "bbox": [358, 316, 474, 394], "first_frame": 320, "last_frame": 327, "best_conf": 0.8982290029525757, "attached_person_id": null}
+{"ts": 1762198810.870948, "camera": "cam0", "class": "Pistol", "bbox": [464, 254, 580, 324], "first_frame": 377, "last_frame": 393, "best_conf": 0.8709008693695068, "attached_person_id": null}
+{"ts": 1762233561.6289215, "camera": "0", "class": "Knife", "bbox": [1, 3, 207, 271], "first_frame": 1, "last_frame": 22, "best_conf": 0.7478456497192383, "attached_person_id": null}
+{"ts": 1762234002.4574327, "camera": "0", "class": "Knife", "bbox": [0, 3, 170, 252], "first_frame": 1, "last_frame": 8, "best_conf": 0.6637917160987854}
